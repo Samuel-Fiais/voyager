@@ -24,6 +24,9 @@ const KanbanView = lazy(() =>
 const ArquivosView = lazy(() =>
   import('@/views/arquivos-view').then((m) => ({ default: m.ArquivosView })),
 )
+const GalaxiaView = lazy(() =>
+  import('@/views/galaxia/galaxia-view').then((m) => ({ default: m.GalaxiaView })),
+)
 const NoteView = lazy(() => import('@/views/note-view').then((m) => ({ default: m.NoteView })))
 const CustomView = lazy(() =>
   import('@/views/custom/custom-view').then((m) => ({ default: m.CustomView })),
@@ -50,6 +53,7 @@ function CurrentView({ id }: { id: NavId | null }) {
   if (id === 'painel') return <PainelView />
   if (id === 'kanban') return <KanbanView />
   if (id === 'demandas') return <DemandasView />
+  if (id === 'galaxia') return <GalaxiaView />
   if (id === 'arquivos') return <ArquivosView />
   const vpath = viewPathOf(id)
   if (vpath) return <CustomView key={vpath} path={vpath} />

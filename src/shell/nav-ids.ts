@@ -1,11 +1,12 @@
 // Ids de navegação do shell.
 
-export const VIEWS = ['painel', 'kanban', 'demandas', 'arquivos'] as const
+export const VIEWS = ['painel', 'kanban', 'demandas', 'galaxia', 'arquivos'] as const
 export type ViewId = (typeof VIEWS)[number]
 export const VIEW_LABEL: Record<ViewId, string> = {
   painel: 'Painel',
   kanban: 'Kanban de tasks',
   demandas: 'Demandas',
+  galaxia: 'Galáxia',
   arquivos: 'Arquivos do vault',
 }
 
